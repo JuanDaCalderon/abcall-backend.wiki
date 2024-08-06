@@ -1,5 +1,5 @@
 # ABCall
-### _Grupo 01_
+_Grupo 01_
 
 ## Equipo:
 * Luis Alberto Cortes Zambrano
