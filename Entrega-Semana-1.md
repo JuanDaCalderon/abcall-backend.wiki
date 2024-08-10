@@ -1,11 +1,8 @@
 ## Criterios de revisión
 1. Épicas y Features asociados al proyecto, en donde se espera que: 
        1. Se definen al menos 2 épicas para el componente web (5 puntos) 
-
        2. Se definen al menos 4 features para el componente web (15 puntos) 
-
        3. Se definen al menos 2 épicas para el componente móvil (5 puntos) 
-
        4. Se definen al menos 4 features para el componente móvil (15 puntos) 
 2. Se crea el acta de constitución del proyecto (20 puntos) 
 3. Se crea el tablero del proyecto (20 puntos) 
