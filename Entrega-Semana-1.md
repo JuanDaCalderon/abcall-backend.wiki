@@ -20,7 +20,7 @@ https://miro.com/app/board/uXjVKr2TfH8=/?share_link_id=257412302741
 ![proyecto final 1](https://github.com/user-attachments/assets/27d9dcfd-460e-4616-afd1-dcc7c2228d01)
 
 ### Tablero de Epicas y Features JIRA:
-_Epicas y backlog en general de alto nivel para el Proyecto ABCall v01, Para acceder toca a g.gonzalez10@uniandes.edu.co (Germán González Montero)_
+_Epicas y backlog en general de alto nivel para el Proyecto ABCall v01, Para acceder toca entrar por medio del correo del tutor g.gonzalez10@uniandes.edu.co (Germán González Montero)_
 https://misw-uniandes.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible
 ![image](https://github.com/user-attachments/assets/691b952c-f41c-4451-91f9-80ce96390a21)
 
