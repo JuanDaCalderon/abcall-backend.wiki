@@ -13,3 +13,17 @@
 ### User story map:
 _Se definieron los dispositivos, los usuarios, las épicas y los features por cada épica, todo esto yendo de lo general a lo más específico._
 https://miro.com/app/board/uXjVKr2TfH8=/?share_link_id=257412302741
+![proyecto final 1](https://github.com/user-attachments/assets/27d9dcfd-460e-4616-afd1-dcc7c2228d01)
+
+### Tablero de Epicas y Features JIRA:
+_Epicas y backlog en general de alto nivel para el Proyecto ABCall v01, Para acceder toca a g.gonzalez10@uniandes.edu.co (Germán González Montero)_
+https://misw-uniandes.atlassian.net/jira/software/projects/ABC/boards/1/backlog?epics=visible
+
+### Tablero Kanban Gestión del proyecto GITHUB:
+_Tablero Kanba para gestión del proyecto internamente por parte del equipo_
+https://github.com/users/JuanDaCalderon/projects/4
+
+### Acta de constitución:
+_Acta de constitución_
+[Acta de Constitucion.pdf](https://github.com/user-attachments/files/16570146/Acta.de.Constitucion.pdf)
+
