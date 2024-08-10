@@ -10,6 +10,10 @@
 
 # ENTREGA 1:
 
+### Acta de constitución:
+_Acta de constitución_
+[Acta de Constitucion.pdf](https://github.com/user-attachments/files/16570146/Acta.de.Constitucion.pdf)
+
 ### User story map:
 _Se definieron los dispositivos, los usuarios, las épicas y los features por cada épica, todo esto yendo de lo general a lo más específico._
 https://miro.com/app/board/uXjVKr2TfH8=/?share_link_id=257412302741
@@ -24,8 +28,3 @@ https://misw-uniandes.atlassian.net/jira/software/projects/ABC/boards/1/backlog?
 _Tablero Kanba para gestión del proyecto internamente por parte del equipo_
 https://github.com/users/JuanDaCalderon/projects/4
 ![image](https://github.com/user-attachments/assets/32e1d69b-7c5b-4469-8127-bf8ab1670e62)
-
-### Acta de constitución:
-_Acta de constitución_
-[Acta de Constitucion.pdf](https://github.com/user-attachments/files/16570146/Acta.de.Constitucion.pdf)
-
