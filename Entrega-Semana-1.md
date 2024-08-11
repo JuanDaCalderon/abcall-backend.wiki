@@ -28,3 +28,7 @@ https://misw-uniandes.atlassian.net/jira/software/projects/ABC/boards/1/backlog?
 _Tablero Kanba para gestión del proyecto internamente por parte del equipo_
 https://github.com/users/JuanDaCalderon/projects/4
 ![image](https://github.com/user-attachments/assets/32e1d69b-7c5b-4469-8127-bf8ab1670e62)
+
+### Video de evidencias
+https://uniandes.voicethread.com/myvoice/thread/28575777/162024168
+https://youtu.be/a2UXmtXrk3E
