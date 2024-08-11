@@ -30,5 +30,5 @@ https://github.com/users/JuanDaCalderon/projects/4
 ![image](https://github.com/user-attachments/assets/32e1d69b-7c5b-4469-8127-bf8ab1670e62)
 
 ### Video de evidencias
-https://uniandes.voicethread.com/myvoice/thread/28575777/162024168
-https://youtu.be/a2UXmtXrk3E
+* https://uniandes.voicethread.com/myvoice/thread/28575777/162024168
+* https://youtu.be/a2UXmtXrk3E
