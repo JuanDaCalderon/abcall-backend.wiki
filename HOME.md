@@ -9,7 +9,7 @@ _Grupo 01_
 
 ## Páginas
 - [SEMANA 1](Entrega-Semana-1)
-- [SEMANA 2](Entrega-Semana-1)
+- [SEMANA 2](Entrega-Semana-2)
 - [SEMANA 3](Entrega-Semana-1)
 - [SEMANA 4](Entrega-Semana-1)
 - [SEMANA 5](Entrega-Semana-1)
