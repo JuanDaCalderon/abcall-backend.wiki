@@ -1,0 +1,37 @@
+## Criterios de revisión
+1. Documento del alcance (20 puntos)
+a. Se incluye la EDT (Estructura de División del Trabajo) en formato árbol (10 puntos)
+b. Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
+
+1. Épicas y Features asociados al proyecto, en donde se espera que:
+- Se definen al menos 2 épicas para el componente web (5 puntos) 
+- Se definen al menos 4 features para el componente web (15 puntos) 
+- Se definen al menos 2 épicas para el componente móvil (5 puntos) 
+- Se definen al menos 4 features para el componente móvil (15 puntos) 
+2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida (DevOps, Jira) (20 puntos)
+* Se definen al menos 2 objetivos (2 puntos)
+* Se definen al menos 2 restricciones de negocio (2 puntos)
+* Se definen al menos 2 restricciones de tecnología (2 puntos)
+* Se definen al menos 2 requisitos de calidad (4 puntos)
+* Se definen el backlog de arquitectura (10 puntos)
+3. Documento de estrategia de pruebas (20 puntos)
+a. El documento incluye componentes a probar (6 puntos)
+b. El documento incluye alcance de las pruebas (unitarias, módulo, integrales) (7 puntos)
+c. El documento incluye tipos de pruebas (manuales, automáticas, rendimiento, usabilidad, seguridad, internacionalización) (7 puntos)
+4. Visión de arquitectura (20 puntos)
+a. Se define el problema de negocio a resolver (1 punto)
+b. Se definen los objetivos de los stakeholders (1 punto)
+c. Se identifican los riesgos (2 puntos)
+d. Se describen las restricciones de negocio y tecnología (2 puntos)
+e. Se describe el esfuerzo estimado para construir la aplicación (2 puntos)
+f. Se incluye el Modelo de contexto (3 puntos)
+g. Se incluye el Modelo de dominio (3 puntos)
+h. Se incluye el Modelo de componentes (3 puntos)
+i. Se incluye el Modelo de despliegue (3 puntos)
+5. Board del proyecto (10 puntos)
+a. Se actualiza el tablero del proyecto (10 puntos)
+6. Showcase (10 puntos)
+a. Se entrega video con evidencias (10 puntos)
+
+# ENTREGA 1:
+
