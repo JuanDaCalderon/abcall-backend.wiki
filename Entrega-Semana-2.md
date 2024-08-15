@@ -37,7 +37,8 @@
 
 1. Documento del alcance (20 puntos)
 * Se incluye la EDT (Estructura de División del Trabajo) en formato árbol (10 puntos)
-<img width="2340" alt="Proyecto final - EDT - Organigrama" src="https://github.com/user-attachments/assets/d972ac0c-8e07-45c2-8e24-5fc4cfc42c68">
+<img width="2340" alt="image" src="https://github.com/user-attachments/assets/53a36d8c-61ab-418e-9e8f-41c4db308083">
+
 
 
 * Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
