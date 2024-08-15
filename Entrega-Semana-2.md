@@ -35,3 +35,11 @@
 
 # ENTREGA 2:
 
+1. Documento del alcance (20 puntos)
+* Se incluye la EDT (Estructura de División del Trabajo) en formato árbol (10 puntos)
+<img width="2340" alt="Proyecto final - EDT - Organigrama" src="https://github.com/user-attachments/assets/d972ac0c-8e07-45c2-8e24-5fc4cfc42c68">
+
+
+* Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
+
+[Proyecto Final 1 - EDT Tabular.pdf](https://github.com/user-attachments/files/16619972/Proyecto.Final.1.-.EDT.Tabular.pdf)
