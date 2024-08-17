@@ -44,7 +44,7 @@
 [EDT Tabular Todo el proyecto + Esfuerzo estimado.pdf](https://github.com/user-attachments/files/16645829/EDT.Tabular.Todo.el.proyecto.%2B.Esfuerzo.estimado.pdf)
 
 ## 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida.
-
+[HOJA DE TRABAJO CON OBJETIVOS, RESTRICCIONES Y REQUISITOS DE CALIDAD..pdf](https://github.com/user-attachments/files/16646413/HOJA.DE.TRABAJO.CON.OBJETIVOS.RESTRICCIONES.Y.REQUISITOS.DE.CALIDAD.pdf)
 
 
 ## 3. Documento de estrategia de pruebas (20 puntos)
