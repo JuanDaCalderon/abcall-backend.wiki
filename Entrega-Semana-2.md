@@ -35,7 +35,7 @@
 
 # ENTREGA 2:
 
-1. Documento del alcance (20 puntos)
+## 1. Documento del alcance (20 puntos)
 * Se incluye la EDT (Estructura de División del Trabajo) en formato árbol (10 puntos)
 <img width="4143" alt="image" src="https://github.com/user-attachments/assets/70ef67c6-d5cd-4228-a2c0-f87903ed2368">
 
@@ -43,13 +43,15 @@
 
 [EDT Tabular Todo el proyecto + Esfuerzo estimado.pdf](https://github.com/user-attachments/files/16645829/EDT.Tabular.Todo.el.proyecto.%2B.Esfuerzo.estimado.pdf)
 
-2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida.
+## 2. Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en la plataforma escogida.
 
 
 
-## Documento de estrategia de pruebas:
+## 3. Documento de estrategia de pruebas (20 puntos)
 [estrategia-pruebas.pdf](https://github.com/user-attachments/files/16646359/estrategia-pruebas.pdf)
 
 
+## 4. Visión de arquitectura (20 puntos)
+[Visión de arquitectura completa.pdf](https://github.com/user-attachments/files/16646368/Vision.de.arquitectura.completa.pdf)
 
 
