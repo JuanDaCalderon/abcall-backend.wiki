@@ -42,6 +42,8 @@
 
 
 * Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
-<img width="244" alt="image" src="https://github.com/user-attachments/assets/28acd66d-bf68-499b-b373-5172f5eab90a">
+<img width="374" alt="image" src="https://github.com/user-attachments/assets/f4d21ce5-ecfd-4030-a58c-51439acd6705">
 
-[Proyecto Final 1 - EDT Tabular.pdf](https://github.com/user-attachments/files/16619972/Proyecto.Final.1.-.EDT.Tabular.pdf)
+
+[EDT tabular + estimacion.pdf](https://github.com/user-attachments/files/16645610/EDT.tabular.%2B.estimacion.pdf)
+
