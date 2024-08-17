@@ -56,3 +56,5 @@
 
 ## 5. Board del proyecto (10 puntos)
 https://github.com/users/JuanDaCalderon/projects/4/views/1
+
+## 6. Showcase (10 puntos)
