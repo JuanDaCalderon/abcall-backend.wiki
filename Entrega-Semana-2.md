@@ -54,4 +54,5 @@
 ## 4. Visión de arquitectura (20 puntos)
 [Visión de arquitectura completa.pdf](https://github.com/user-attachments/files/16646368/Vision.de.arquitectura.completa.pdf)
 
-
+## 5. Board del proyecto (10 puntos)
+https://github.com/users/JuanDaCalderon/projects/4/views/1
