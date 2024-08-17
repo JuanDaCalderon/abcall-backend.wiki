@@ -42,3 +42,8 @@
 * Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
 
 [EDT Tabular Todo el proyecto + Esfuerzo estimado.pdf](https://github.com/user-attachments/files/16645829/EDT.Tabular.Todo.el.proyecto.%2B.Esfuerzo.estimado.pdf)
+
+
+## Documento de estrategia de pruebas:
+[estrategia-pruebas.pdf](https://github.com/user-attachments/files/16646359/estrategia-pruebas.pdf)
+
