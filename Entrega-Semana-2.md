@@ -37,6 +37,8 @@
 
 1. Documento del alcance (20 puntos)
 * Se incluye la EDT (Estructura de División del Trabajo) en formato árbol (10 puntos)
+<img width="4143" alt="image" src="https://github.com/user-attachments/assets/70ef67c6-d5cd-4228-a2c0-f87903ed2368">
 
+* Se incluye la EDT (Estructura de División del Trabajo) en formato tabular (10 puntos)
 
 [EDT Tabular Todo el proyecto + Esfuerzo estimado.pdf](https://github.com/user-attachments/files/16645829/EDT.Tabular.Todo.el.proyecto.%2B.Esfuerzo.estimado.pdf)
