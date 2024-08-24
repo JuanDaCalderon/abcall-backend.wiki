@@ -17,6 +17,11 @@ https://misw-uniandes.atlassian.net/jira/software/projects/ABC/boards/1/backlog
 ## Link historias de usuario de arquitectura
 https://misw-uniandes.atlassian.net/jira/software/projects/ABCA/boards/2/backlog
 
+La velocidad del equipo para un sprint de 2 semanas es de 20 puntos de historia de usuario 
+![image](https://github.com/user-attachments/assets/f371582f-af33-4315-9f22-e7357ba8d4d0)
+
+![image](https://github.com/user-attachments/assets/8491af25-149f-4781-abef-f4d9ea8bc1d6)
+
 
 # 3. Documento de estrategia de pruebas (6 puntos)
 
