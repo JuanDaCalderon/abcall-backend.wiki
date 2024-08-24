@@ -8,7 +8,7 @@
 
 * Se define la capacidad del grupo en términos de puntos de historia
 
-* 3. Documento de estrategia de pruebas (6 puntos)
+# 3. Documento de estrategia de pruebas (6 puntos)
 
 * Componentes a probar 
 
