@@ -1,5 +1,8 @@
 # 1. Hoja de trabajo escenarios de calidad en la que se incluyen al menos dos escenarios por requisito definido que  permitan validar posteriormente los ASR del proyecto (30 puntos) 
 
+[Requisitos y escenarios de calidad.pdf](https://github.com/user-attachments/files/16738276/Requisitos.y.escenarios.de.calidad.pdf)
+
+
 # 2. Documento con historias de usuario (alto nivel funcional y detalladas arquitectura) en la plataforma seleccionada. Priorización. (40 puntos)
 
 * Se incluyen las historias de usuario web y móvil para el proyecto 
