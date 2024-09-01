@@ -14,4 +14,5 @@ Actualización del plan de trabajo y tablero (10 puntos)
 
 4. Video con evidencias (10 puntos)
 
-[Entrega Semana 4.pdf](https://github.com/user-attachments/files/16827163/Entrega.Semana.4.pdf)
+
+[Entrega Semana 4.pdf](https://github.com/user-attachments/files/16827189/Entrega.Semana.4.pdf)
